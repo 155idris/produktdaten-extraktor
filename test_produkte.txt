@@ -1,0 +1,14 @@
+Produkt: Holzstuhl Modell A
+Preis: 89,99€
+Artikelnummer: STU-001
+Beschreibung: Massivholzstuhl aus Eiche, belastbar bis 120kg
+
+Produkt: Schreibtischlampe LED
+Preis: 34,50€
+Artikelnummer: LAM-042
+Beschreibung: Dimmbare LED Lampe, 3 Helligkeitsstufen
+
+Produkt: Kaffeetasse Keramik
+Preis: 12,00€
+Artikelnummer: TAS-007
+Beschreibung: Handgefertigte Keramiktasse, 300ml, spülmaschinenfest
